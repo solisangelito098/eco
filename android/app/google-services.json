@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "200502161445",
+    "project_id": "ecobug-4decd",
+    "storage_bucket": "ecobug-4decd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200502161445:android:6054632aad565edb108fcc",
+        "android_client_info": {
+          "package_name": "com.example.ecobug_costales_etr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB8aCL4lUUs6G8ihsrO-xsiefO0uW_yLY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
